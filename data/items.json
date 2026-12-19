@@ -1,0 +1,996 @@
+{
+  "amazon_tag": "sohganizer-22",
+  "updated_at": "2026-12-19",
+  "items": [
+    {
+      "asin": "B0D31QNZCC",
+      "category": "照明",
+      "brand": "Artemide",
+      "name": "トロメオ テーブルライト（ベース BK）",
+      "note": "アームの角度で光を操る、照明デザインの金字塔。",
+      "tastes": [
+        "モード",
+        "ミニマル",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "デスク",
+        "リビング"
+      ],
+      "price": 105600,
+      "price_band": "¥30,000〜",
+      "image": "images/B0D31QNZCC.jpg",
+      "added": "2026-12-19",
+      "order": 1,
+      "amazon_title": "トロメオ テーブルライト ベース BK アルテミデ"
+    },
+    {
+      "asin": "B0D31S89W9",
+      "category": "照明",
+      "brand": "Artemide",
+      "name": "トロメオ テーブルライト（ベース SV）",
+      "note": "シルバーの佇まいが、無機質なデスクに映える。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [
+        "シルバー"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 105600,
+      "price_band": "¥30,000〜",
+      "image": "images/B0D31S89W9.jpg",
+      "added": "2026-12-19",
+      "order": 2,
+      "amazon_title": "トロメオ テーブルライト ベース SV アルテミデ"
+    },
+    {
+      "asin": "B0CLLGCLHH",
+      "category": "照明",
+      "brand": "ART WORK STUDIO",
+      "name": "ビジョン LED フロアランプ(S) ブラック",
+      "note": "細い支柱がすっと立つ、ミニマルなフロアランプ。",
+      "tastes": [
+        "ミニマル",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "リビング",
+        "ベッドルーム"
+      ],
+      "price": 49500,
+      "price_band": "¥30,000〜",
+      "image": "images/B0CLLGCLHH.jpg",
+      "added": "2026-12-19",
+      "order": 3,
+      "amazon_title": "アートワークスタジオ ビジョン LED フロアランプ(S) 40000時間 調光 調色 (暖色/白色 切り替え可) 間接照明 小スペース AW-0623E-BK (ブラック)【LED電球内蔵】"
+    },
+    {
+      "asin": "B076D52YFW",
+      "category": "照明",
+      "brand": "エジソンバルブ",
+      "name": "LED電球 スパイラル ロングゴールド E26",
+      "note": "裸電球のまま飾りたい、螺旋のフィラメント。",
+      "tastes": [
+        "インダストリアル",
+        "ミッドセンチュリー"
+      ],
+      "colors": [
+        "クリア・ガラス"
+      ],
+      "scenes": [
+        "リビング",
+        "ベッドルーム"
+      ],
+      "price": 2530,
+      "price_band": "〜¥5,000",
+      "image": "images/B076D52YFW.jpg",
+      "added": "2026-12-19",
+      "order": 4,
+      "amazon_title": "E26 調光器対応 エジソンバルブ LED電球 スパイラル (ロングゴールド) 4W 電球色2200K レトロ ヴィンテージ風 カフェ照明 間接照明"
+    },
+    {
+      "asin": "B08CDGY3XK",
+      "category": "照明",
+      "brand": "共同照明",
+      "name": "ダクトレール用スポットライト 4個セット ブラック",
+      "note": "黒いスポットを並べて、ギャラリーのような光を。",
+      "tastes": [
+        "インダストリアル",
+        "モード"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "リビング"
+      ],
+      "price": 8454,
+      "price_band": "¥5,000〜¥15,000",
+      "image": "images/B08CDGY3XK.jpg",
+      "added": "2026-12-19",
+      "order": 5,
+      "amazon_title": "共同照明 4個セット ダクトレール用スポットライト E26 LED電球60W形付き 調光調色 リモコン付き ブラック GT-SETGDE26B-A-9WCT-4B-Y"
+    },
+    {
+      "asin": "B002BS160W",
+      "category": "照明",
+      "brand": "不二貿易",
+      "name": "ガラス ボール型 テーブルランプ 25cm",
+      "note": "まんまるのガラスが、やわらかく光をひろげる。",
+      "tastes": [
+        "モダン",
+        "ミニマル"
+      ],
+      "colors": [
+        "クリア・ガラス",
+        "ホワイト"
+      ],
+      "scenes": [
+        "ベッドルーム",
+        "リビング"
+      ],
+      "price": 4036,
+      "price_band": "〜¥5,000",
+      "image": "images/B002BS160W.jpg",
+      "added": "2026-12-19",
+      "order": 6,
+      "amazon_title": "不二貿易(Fujiboeki) テーブルランプ フロアライト 幅25×奥行25×高さ25cm インテリアライト ガラス ボール型 LEDライトのみ対応 66807"
+    },
+    {
+      "asin": "B07G5Q7JDK",
+      "category": "照明",
+      "brand": "Kartell",
+      "name": "ブルーム LEDライト CW2",
+      "note": "クリスタルのような陰影が美しい、透明感のある灯り。",
+      "tastes": [
+        "モダン",
+        "モード"
+      ],
+      "colors": [
+        "クリア・ガラス"
+      ],
+      "scenes": [
+        "リビング",
+        "ベッドルーム"
+      ],
+      "price": 52400,
+      "price_band": "¥30,000〜",
+      "image": "images/B07G5Q7JDK.jpg",
+      "added": "2026-12-19",
+      "order": 7,
+      "amazon_title": "カルテル ライト 照明 LED クリスタル φ28/H19cm (全高22cm) ブルーム CW2 SFHL-K9272-B4【国内総代理店正規品】"
+    },
+    {
+      "asin": "B07G5CQHTL",
+      "category": "照明",
+      "brand": "Kartell",
+      "name": "PLANET LEDテーブルランプ グレイ（吉岡徳仁）",
+      "note": "置くだけでオブジェになる、ロータイプの灯り。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [],
+      "scenes": [
+        "リビング",
+        "玄関・棚"
+      ],
+      "price": 86528,
+      "price_band": "¥30,000〜",
+      "image": "images/B07G5CQHTL.jpg",
+      "added": "2026-12-19",
+      "order": 8,
+      "amazon_title": "Kartell(カルテル) LEDテーブルランプ PLANET プラネット フロア グレイ W30/D30/H29cm 吉岡徳仁デザイン【国内総代理店正規品】 SFHL-K9386-FU"
+    },
+    {
+      "asin": "B0GZ6VXBFJ",
+      "category": "観葉植物",
+      "brand": "フラワーコーポレーション",
+      "name": "モンステラ 幹上がり 陶器鉢 マットブラック",
+      "note": "艶消しの黒鉢に、モンステラの切れ込み葉。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック",
+        "グリーン"
+      ],
+      "scenes": [
+        "リビング"
+      ],
+      "price": 8910,
+      "price_band": "¥5,000〜¥15,000",
+      "image": "images/B0GZ6VXBFJ.jpg",
+      "added": "2026-12-19",
+      "order": 9,
+      "amazon_title": "フラワーコーポレーション モンステラ 幹上がり 幹立ち 株立ち 陶器鉢 マット ツヤなし ブラック 黒 選べる 本物 室内 観葉植物"
+    },
+    {
+      "asin": "B0GX51WCF1",
+      "category": "観葉植物",
+      "brand": "はなみどり",
+      "name": "ザミオクルカス レイブン 4号",
+      "note": "黒に近い深い葉色がモードな、育てやすい一鉢。",
+      "tastes": [
+        "モード",
+        "ミニマル"
+      ],
+      "colors": [
+        "ブラック",
+        "グリーン"
+      ],
+      "scenes": [
+        "リビング",
+        "玄関・棚"
+      ],
+      "price": 3253,
+      "price_band": "〜¥5,000",
+      "image": "images/B0GX51WCF1.jpg",
+      "added": "2026-12-19",
+      "order": 10,
+      "amazon_title": "観葉植物 ザミオクルカス レイブン 4号 育成鉢 1鉢 Zamioculcas zamifolia 'Raven' ザミフォーリア 黒葉 本物 はなみどり"
+    },
+    {
+      "asin": "B07TNP6S71",
+      "category": "観葉植物",
+      "brand": "彩植健美",
+      "name": "フィカス・ウンベラータ 6号（ホワイト鉢）",
+      "note": "大きなハート形の葉と、白いセラアート鉢。",
+      "tastes": [
+        "ミニマル",
+        "ジャパンディ"
+      ],
+      "colors": [
+        "ホワイト",
+        "グリーン"
+      ],
+      "scenes": [
+        "リビング"
+      ],
+      "price": 5980,
+      "price_band": "¥5,000〜¥15,000",
+      "image": "images/B07TNP6S71.jpg",
+      "added": "2026-12-19",
+      "order": 11,
+      "amazon_title": "観葉植物 本物 選べる観葉植物 6号鉢 (フィカス・ウンベラータ, ホワイト) 【セラアート鉢】"
+    },
+    {
+      "asin": "B0F745N8GW",
+      "category": "観葉植物",
+      "brand": "miipas",
+      "name": "サンスベリア 5号鉢",
+      "note": "まっすぐ伸びる葉が、空間をきりっと引き締める。",
+      "tastes": [
+        "ミニマル",
+        "モダン"
+      ],
+      "colors": [
+        "グリーン"
+      ],
+      "scenes": [
+        "玄関・棚",
+        "リビング"
+      ],
+      "price": 3641,
+      "price_band": "〜¥5,000",
+      "image": "images/B0F745N8GW.jpg",
+      "added": "2026-12-19",
+      "order": 12,
+      "amazon_title": "[ miipas ] サンスベリア 5号鉢 観葉植物 本物 スネークプラント 鉢植え サンセベリア 【 初心者でも 室内 オフィス テーブル や 床置き で 育てやすい 5号サイズ 】 インテリア プラ鉢"
+    },
+    {
+      "asin": "B08R9J8YXV",
+      "category": "観葉植物",
+      "brand": "TAHITI MARCHE",
+      "name": "テーブルオリーブ 5号鉢植え（グレー）",
+      "note": "細い葉が軽やかな、室内向きのオリーブ。",
+      "tastes": [
+        "ジャパンディ",
+        "ミニマル"
+      ],
+      "colors": [
+        "グリーン"
+      ],
+      "scenes": [
+        "リビング",
+        "玄関・棚"
+      ],
+      "price": 3980,
+      "price_band": "〜¥5,000",
+      "image": "images/B08R9J8YXV.jpg",
+      "added": "2026-12-19",
+      "order": 13,
+      "amazon_title": "コンパクト樹形で室内にピッタリ 《テーブルオリーブ 5号鉢植え》 選べる鉢カラー オリーブの木 観葉植物 新築祝い 結婚祝い 開店祝い 誕生日プレゼント (グレー)"
+    },
+    {
+      "asin": "B0DXKRV6NC",
+      "category": "観葉植物",
+      "brand": "Arabia",
+      "name": "SN プラントポット & ソーサー マットブラック 16cm",
+      "note": "マットブラックの陶器で、植物をグラフィカルに。",
+      "tastes": [
+        "モード",
+        "ミニマル"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "玄関・棚",
+        "リビング"
+      ],
+      "price": 13970,
+      "price_band": "¥5,000〜¥15,000",
+      "image": "images/B0DXKRV6NC.jpg",
+      "added": "2026-12-19",
+      "order": 14,
+      "amazon_title": "【正規輸入品】 アラビア SN プラントポット 植木鉢 & ソーサー マットブラック 16cm 1077288"
+    },
+    {
+      "asin": "B08WXGL33V",
+      "category": "観葉植物",
+      "brand": "Dulton",
+      "name": "セメントポット ラウンド M",
+      "note": "打ちっぱなしのような質感の、無骨なセメント鉢。",
+      "tastes": [
+        "インダストリアル",
+        "ミニマル"
+      ],
+      "colors": [],
+      "scenes": [
+        "玄関・棚"
+      ],
+      "price": 1653,
+      "price_band": "〜¥5,000",
+      "image": "images/B08WXGL33V.jpg",
+      "added": "2026-12-19",
+      "order": 15,
+      "amazon_title": "ダルトン(Dulton) プランター セメント ポット Mサイズ 丸形タイプ 底穴あり CEMENT POT ROUND G20-0219M"
+    },
+    {
+      "asin": "B0BGJDKQGL",
+      "category": "観葉植物",
+      "brand": "RYOHIN Lab.",
+      "name": "ガラス霧吹き アンティーク 200ml",
+      "note": "グラデーションのガラスが、棚の上でも絵になる。",
+      "tastes": [
+        "ミッドセンチュリー",
+        "モード"
+      ],
+      "colors": [
+        "グリーン",
+        "クリア・ガラス"
+      ],
+      "scenes": [
+        "玄関・棚",
+        "リビング"
+      ],
+      "price": 1249,
+      "price_band": "〜¥5,000",
+      "image": "images/B0BGJDKQGL.jpg",
+      "added": "2026-12-19",
+      "order": 16,
+      "amazon_title": "【飾っても絵になる】 RYOHIN Lab.(良品ラボ) 霧吹き ガラス アンティーク スプレー 観葉植物 園芸 ミスト 掃除 アルコール対応 透明 200ml グラデーショングリーン"
+    },
+    {
+      "asin": "B096LFK32N",
+      "category": "インテリア",
+      "brand": "無印良品",
+      "name": "壁に付けられる家具 ミラー ウォールナット 小",
+      "note": "木枠の薄いミラーで、壁に静かな奥行きを。",
+      "tastes": [
+        "ジャパンディ",
+        "ミニマル"
+      ],
+      "colors": [
+        "ウッド"
+      ],
+      "scenes": [
+        "玄関・棚",
+        "ベッドルーム"
+      ],
+      "price": 4995,
+      "price_band": "〜¥5,000",
+      "image": "images/B096LFK32N.jpg",
+      "added": "2026-12-19",
+      "order": 17,
+      "amazon_title": "無印良品 壁に付けられる家具ミラー ウォールナット材 小 幅44×奥行2×高さ32.5cm 44505168"
+    },
+    {
+      "asin": "B000ULGD8M",
+      "category": "インテリア",
+      "brand": "A.P.J.",
+      "name": "アルミポスターフレーム フィットフレーム A2 ブラック",
+      "note": "細い黒のアルミ枠で、ポスターを一枚の作品に。",
+      "tastes": [
+        "モード",
+        "ミニマル"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "リビング",
+        "玄関・棚"
+      ],
+      "price": 2442,
+      "price_band": "〜¥5,000",
+      "image": "images/B000ULGD8M.jpg",
+      "added": "2026-12-19",
+      "order": 18,
+      "amazon_title": "A.P.J. アルミポスターフレーム/フィットフレーム A2サイズ（420×594mm）ブラック"
+    },
+    {
+      "asin": "B001I91K2E",
+      "category": "インテリア",
+      "brand": "MONDAINE",
+      "name": "ウォールクロック ブラック",
+      "note": "スイス鉄道時計の、見間違いようのない文字盤。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "リビング",
+        "玄関・棚"
+      ],
+      "price": 26400,
+      "price_band": "¥15,000〜¥30,000",
+      "image": "images/B001I91K2E.jpg",
+      "added": "2026-12-19",
+      "order": 19,
+      "amazon_title": "MONDAINE (モンディーン) 掛け時計 ウォールクロック ブラック A990.CLOCK.64SBB [並行輸入品]"
+    },
+    {
+      "asin": "B00PRZLC2S",
+      "category": "インテリア",
+      "brand": "Dulton",
+      "name": "ウォールクロック ブラック 210mm",
+      "note": "無骨な黒縁と白い文字盤の、インダストリアルな時計。",
+      "tastes": [
+        "インダストリアル",
+        "ミニマル"
+      ],
+      "colors": [
+        "ブラック",
+        "ホワイト"
+      ],
+      "scenes": [
+        "リビング",
+        "デスク"
+      ],
+      "price": 3618,
+      "price_band": "〜¥5,000",
+      "image": "images/B00PRZLC2S.jpg",
+      "added": "2026-12-19",
+      "order": 20,
+      "amazon_title": "ダルトン(Dulton) ウォールクロック ブラック お部屋の印象に合わせて選べるカラー展開 掛け時計 直径210mm 奥行65mm S426-207BK"
+    },
+    {
+      "asin": "B0CSK2XR5J",
+      "category": "インテリア",
+      "brand": "Probasto",
+      "name": "イームズ シェルチェア ブラック",
+      "note": "黒いシェルと木脚、ミッドセンチュリーの定番。",
+      "tastes": [
+        "ミッドセンチュリー",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック",
+        "ウッド"
+      ],
+      "scenes": [
+        "リビング",
+        "デスク"
+      ],
+      "price": 3980,
+      "price_band": "〜¥5,000",
+      "image": "images/B0CSK2XR5J.jpg",
+      "added": "2026-12-19",
+      "order": 21,
+      "amazon_title": "イームズシェルチェア Probasto イームズチェアー オシャレ ダイニングチェア シェルチェア イームズ 椅子 北欧 木脚 組立簡単 1脚（ブラック）"
+    },
+    {
+      "asin": "B0FH664QPG",
+      "category": "インテリア",
+      "brand": "—",
+      "name": "サイドテーブル 丸型 スリム ブラック",
+      "note": "細い脚で高く立つ、彫刻のようなサイドテーブル。",
+      "tastes": [
+        "ミニマル",
+        "モード"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "ベッドルーム",
+        "リビング"
+      ],
+      "price": 6999,
+      "price_band": "¥5,000〜¥15,000",
+      "image": "images/B0FH664QPG.jpg",
+      "added": "2026-12-19",
+      "order": 22,
+      "amazon_title": "サイドテーブル 丸型 スリム ブラック W24×D24×H75cm コーヒーテーブル ベッドテーブル"
+    },
+    {
+      "asin": "B073B7TXX3",
+      "category": "インテリア",
+      "brand": "Holmegaard",
+      "name": "フローラベース 12cm スモーク",
+      "note": "スモークグレーのガラスが、光を静かに透かす。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [
+        "クリア・ガラス"
+      ],
+      "scenes": [
+        "玄関・棚",
+        "リビング"
+      ],
+      "price": 4200,
+      "price_band": "〜¥5,000",
+      "image": "images/B073B7TXX3.jpg",
+      "added": "2026-12-19",
+      "order": 23,
+      "amazon_title": "ホルムガード フローラベース 12cm スモーク"
+    },
+    {
+      "asin": "B07DP94B25",
+      "category": "インテリア",
+      "brand": "山崎実業 tower",
+      "name": "メタルトレー L ブラック",
+      "note": "鍵やアクセサリーを、黒いトレーにまとめて。",
+      "tastes": [
+        "ミニマル",
+        "インダストリアル"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "玄関・棚"
+      ],
+      "price": 1556,
+      "price_band": "〜¥5,000",
+      "image": "images/B07DP94B25.jpg",
+      "added": "2026-12-19",
+      "order": 24,
+      "amazon_title": "山崎実業(Yamazaki) メタルトレー L ブラック 約W22XD10XH1.5cm タワー tower 洗面所 卓上 小物入れ トレイ 4222"
+    },
+    {
+      "asin": "B09Y873NV9",
+      "category": "インテリア",
+      "brand": "グラムスタイル",
+      "name": "ジュート ラグ 円形 120cm",
+      "note": "天然素材のざっくりした円形ラグ。",
+      "tastes": [
+        "ジャパンディ"
+      ],
+      "colors": [
+        "ウッド"
+      ],
+      "scenes": [
+        "リビング",
+        "ベッドルーム"
+      ],
+      "price": 7050,
+      "price_band": "¥5,000〜¥15,000",
+      "image": "images/B09Y873NV9.jpg",
+      "added": "2026-12-19",
+      "order": 25,
+      "amazon_title": "グラムスタイル ジュート ラグ ラグマット カーペット ナチュラル 円形 120cm 麻 天然素材 西海岸 風 インド ラウンド 丸"
+    },
+    {
+      "asin": "B07GP472RB",
+      "category": "デスク環境",
+      "brand": "BALMUDA",
+      "name": "The Light 太陽光LEDデスクライト ブラック",
+      "note": "太陽光に近い光で、手元を自然に照らす。",
+      "tastes": [
+        "モード",
+        "ミニマル"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 39000,
+      "price_band": "¥30,000〜",
+      "image": "images/B07GP472RB.jpg",
+      "added": "2026-12-19",
+      "order": 26,
+      "amazon_title": "【１年保証付】バルミューダ ザ・ライト 太陽光LEDデスクライト ブラック BALMUDA The Light L01A-BK【合格祝い 入学祝い 目に優しい 影ができない】"
+    },
+    {
+      "asin": "B0763MHTKH",
+      "category": "デスク環境",
+      "brand": "山田照明",
+      "name": "Z-LIGHT Z-80PROII ブラック",
+      "note": "建築家にも愛される、黒いアームのデスクライト。",
+      "tastes": [
+        "インダストリアル",
+        "モード"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 22360,
+      "price_band": "¥15,000〜¥30,000",
+      "image": "images/B0763MHTKH.jpg",
+      "added": "2026-12-19",
+      "order": 27,
+      "amazon_title": "山田照明 Z-LIGHT LEDデスクライト 高演色LED ブラック 上締めクランプ付き Z-80PROIIB"
+    },
+    {
+      "asin": "B0BRWP5TWF",
+      "category": "デスク環境",
+      "brand": "woodmate",
+      "name": "レザー デスクマット ブラック 80×40cm",
+      "note": "黒いレザーで、デスクの面をひとつに整える。",
+      "tastes": [
+        "モード",
+        "ミニマル"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 2180,
+      "price_band": "〜¥5,000",
+      "image": "images/B0BRWP5TWF.jpg",
+      "added": "2026-12-19",
+      "order": 28,
+      "amazon_title": "空間を調和するデスクマット 『空間デザイナー監修』 レザー 裏面コルク デスクパッド (ブラック, 80cm × 40cm)"
+    },
+    {
+      "asin": "B07H774Q42",
+      "category": "デスク環境",
+      "brand": "BoYata",
+      "name": "ノートパソコンスタンド アルミ合金",
+      "note": "アルミのミニマルな造形で、視線を上げる。",
+      "tastes": [
+        "ミニマル",
+        "モダン"
+      ],
+      "colors": [
+        "シルバー"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 4797,
+      "price_band": "〜¥5,000",
+      "image": "images/B07H774Q42.jpg",
+      "added": "2026-12-19",
+      "order": 29,
+      "amazon_title": "BoYata ノートパソコンスタンド PCスタンド 無段階高さ・角度調整 人間工学設計 姿勢改善 猫背対策 アルミ合金製 17インチまで対応"
+    },
+    {
+      "asin": "B082V12YX6",
+      "category": "デスク環境",
+      "brand": "FITUEYES",
+      "name": "モニター台 木製天板 二段式 54cm オーク",
+      "note": "木の天板で、モニター下に収納スペースを。",
+      "tastes": [
+        "ジャパンディ"
+      ],
+      "colors": [
+        "ウッド"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 2672,
+      "price_band": "〜¥5,000",
+      "image": "images/B082V12YX6.jpg",
+      "added": "2026-12-19",
+      "order": 30,
+      "amazon_title": "Fitueyes モニター台 パソコン台 モニタースタンド 机上台54cm横幅 木製天板 二段式PC台卓上机上ラックpcモニター台 卓上 収納 オーク"
+    },
+    {
+      "asin": "B0846HM9WF",
+      "category": "デスク環境",
+      "brand": "Herman Miller",
+      "name": "セイルチェア アルミニウム ブラック",
+      "note": "フレームのラインが美しい、モードなワークチェア。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック",
+        "シルバー"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 123200,
+      "price_band": "¥30,000〜",
+      "image": "images/B0846HM9WF.jpg",
+      "added": "2026-12-19",
+      "order": 31,
+      "amazon_title": "【正規品】 Herman Miller (ハーマンミラー) セイルチェア オフィスチェア アルミニウム ブラック BBキャスター 12年保証 AS1YA23HAN2BKBBBKBK9119"
+    },
+    {
+      "asin": "B0CQJXTTJ1",
+      "category": "デスク環境",
+      "brand": "無印良品",
+      "name": "木製コンパクトデスク 幅80×奥行50cm",
+      "note": "無駄のない木のデスクで、作業場所をすっきり。",
+      "tastes": [
+        "ジャパンディ",
+        "ミニマル"
+      ],
+      "colors": [
+        "ウッド"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 12912,
+      "price_band": "¥5,000〜¥15,000",
+      "image": "images/B0CQJXTTJ1.jpg",
+      "added": "2026-12-19",
+      "order": 32,
+      "amazon_title": "無印良品 木製コンパクトデスク 幅80×奥行50×高さ70cm 83706272"
+    },
+    {
+      "asin": "B09HQCW3P8",
+      "category": "デスク環境",
+      "brand": "ロジクール",
+      "name": "MX KEYS mini グラファイト",
+      "note": "薄く静かな、グラファイトのミニマルキーボード。",
+      "tastes": [
+        "ミニマル",
+        "モード"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 16400,
+      "price_band": "¥15,000〜¥30,000",
+      "image": "images/B09HQCW3P8.jpg",
+      "added": "2026-12-19",
+      "order": 33,
+      "amazon_title": "ロジクール MX KEYS mini KX700GR ミニマリスト ワイヤレス イルミネイテッド キーボード グラファイト 充電式 bluetooth Logi Bolt Unifying非対応 USB-C-A 日本語配列 windows mac chrome ios Android 無線 KX700 国内正規品"
+    },
+    {
+      "asin": "B0B2QQDKR8",
+      "category": "ガジェット",
+      "brand": "Anker",
+      "name": "511 Charger (Nano 3, 30W) ブラック",
+      "note": "手のひらサイズの黒い急速充電器。",
+      "tastes": [
+        "ミニマル"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 1990,
+      "price_band": "〜¥5,000",
+      "image": "images/B0B2QQDKR8.jpg",
+      "added": "2026-12-19",
+      "order": 34,
+      "amazon_title": "Anker 511 Charger (Nano 3, 30W) ブラック"
+    },
+    {
+      "asin": "B086X5HV31",
+      "category": "ガジェット",
+      "brand": "BALMUDA",
+      "name": "The Speaker ブラック",
+      "note": "ランタンのような光と音を楽しむスピーカー。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "リビング",
+        "ベッドルーム"
+      ],
+      "price": 39578,
+      "price_band": "¥30,000〜",
+      "image": "images/B086X5HV31.jpg",
+      "added": "2026-12-19",
+      "order": 35,
+      "amazon_title": "バルミューダ ザ・スピーカー ブラック Bluetoothスピーカー BALMUDA The Speaker M01A-BK"
+    },
+    {
+      "asin": "B0B1QPMNYR",
+      "category": "ガジェット",
+      "brand": "Marshall",
+      "name": "ACTON III Bluetoothスピーカー ブラック",
+      "note": "黒とゴールドの、ロックな佇まい。",
+      "tastes": [
+        "インダストリアル",
+        "ミッドセンチュリー"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "リビング"
+      ],
+      "price": 39980,
+      "price_band": "¥30,000〜",
+      "image": "images/B0B1QPMNYR.jpg",
+      "added": "2026-12-19",
+      "order": 36,
+      "amazon_title": "Marshall ワイヤレススピーカー Bluetoothスピーカー ACTON III BLACK (ブラック) 【国内正規品】"
+    },
+    {
+      "asin": "B0CXPSBKVR",
+      "category": "ガジェット",
+      "brand": "Nothing",
+      "name": "Nothing Ear ワイヤレスイヤホン",
+      "note": "透明なケースが目を引く、デザイン志向のイヤホン。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [
+        "クリア・ガラス",
+        "ホワイト"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 15600,
+      "price_band": "¥15,000〜¥30,000",
+      "image": "images/B0CXPSBKVR.jpg",
+      "added": "2026-12-19",
+      "order": 37,
+      "amazon_title": "Nothing (ナッシング) ワイヤレスイヤホン Nothing Ear :【VGP 2025 金賞】/ アクティブノイズキャンセリング/Bluetooth / 最大40.5時間再生 / ハイレゾ/外音取り込み/マイク付き/マルチポイント/iPhone & Android対応/完全ワイヤレス/ホワイト"
+    },
+    {
+      "asin": "B0CHRMXTHY",
+      "category": "ガジェット",
+      "brand": "MOFT",
+      "name": "スマホスタンド MagSafe対応 MOVAS",
+      "note": "薄く折りたためる、ミニマルなスマホスタンド。",
+      "tastes": [
+        "ミニマル"
+      ],
+      "colors": [],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 4335,
+      "price_band": "〜¥5,000",
+      "image": "images/B0CHRMXTHY.jpg",
+      "added": "2026-12-19",
+      "order": 38,
+      "amazon_title": "MOFT 【公式直営店】スマホスタンド MagSafe対応 iPhone 18/17/16/15/14/13/12シリーズ対応 MOVAS™素材"
+    },
+    {
+      "asin": "B0CJFYTB48",
+      "category": "ガジェット",
+      "brand": "BRAUN",
+      "name": "BC24 デジタルクロック",
+      "note": "バウハウス的な丸いフォルムのデジタル時計。",
+      "tastes": [
+        "モダン",
+        "ミッドセンチュリー"
+      ],
+      "colors": [
+        "ブラック",
+        "ホワイト"
+      ],
+      "scenes": [
+        "ベッドルーム",
+        "デスク"
+      ],
+      "price": 10501,
+      "price_band": "¥5,000〜¥15,000",
+      "image": "images/B0CJFYTB48.jpg",
+      "added": "2026-12-19",
+      "order": 39,
+      "amazon_title": "BRAUN ブラウン BC24 Digital Clock デジタル クロック LED アラーム 時計 置き時計 目覚まし時計 スヌーズ ミニマル デザイン べセル"
+    },
+    {
+      "asin": "B0FX4Z6SCC",
+      "category": "ガジェット",
+      "brand": "Harman Kardon",
+      "name": "AURA STUDIO 5 ブラック",
+      "note": "透明ドームの中で光が揺れるスピーカー。",
+      "tastes": [
+        "モード",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック",
+        "クリア・ガラス"
+      ],
+      "scenes": [
+        "リビング"
+      ],
+      "price": 39900,
+      "price_band": "¥30,000〜",
+      "image": "images/B0FX4Z6SCC.jpg",
+      "added": "2026-12-19",
+      "order": 40,
+      "amazon_title": "Harman Kardon AURA STUDIO 5 ブラック HKAURAS5BLKJN スピーカー Bluetooth"
+    },
+    {
+      "asin": "B0D5CXGDPC",
+      "category": "ガジェット",
+      "brand": "Belkin",
+      "name": "Qi2 15W 3in1 ワイヤレス充電器 ブラック",
+      "note": "3台をまとめて充電できる、黒いスタンド。",
+      "tastes": [
+        "ミニマル",
+        "モダン"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "デスク",
+        "ベッドルーム"
+      ],
+      "price": 4800,
+      "price_band": "〜¥5,000",
+      "image": "images/B0D5CXGDPC.jpg",
+      "added": "2026-12-19",
+      "order": 41,
+      "amazon_title": "Belkin Qi2 15W 3in1ワイヤレス充電器 MagSafe対応 折りたたみ式magsafe スタンド iPhone 18対応 ブラック"
+    },
+    {
+      "asin": "B09ZFD9CBB",
+      "category": "ガジェット",
+      "brand": "SONY",
+      "name": "WH-1000XM5 ブラック",
+      "note": "削ぎ落としたデザインのノイズキャンセリング。",
+      "tastes": [
+        "モード",
+        "ミニマル"
+      ],
+      "colors": [
+        "ブラック"
+      ],
+      "scenes": [
+        "デスク"
+      ],
+      "price": 34510,
+      "price_band": "¥30,000〜",
+      "image": "images/B09ZFD9CBB.jpg",
+      "added": "2026-12-19",
+      "order": 42,
+      "amazon_title": "ソニー(SONY) ワイヤレスノイズキャンセリングステレオヘッドホン WH-1000XM5:【VGP殿堂入り】 / ノイキャン性能向上/Amazon Alexa搭載/通話性能向上/ソフトフィットレザーによる高い遮音性/ブラック / WH1000XM5 BM"
+    }
+  ]
+}

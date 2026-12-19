@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>int.｜モードに選ぶ、インテリア・照明・植物・デスクのセレクト</title>
+<meta name="description" content="インテリア・照明・観葉植物・デスク環境・ガジェットを、モードな視点でセレクト。カテゴリ・テイスト・カラー・価格帯・シーンのタグで絞り込めます。" />
+<meta name="theme-color" content="#ffffff" />
+<meta name="application-name" content="int." />
+<meta name="apple-mobile-web-app-title" content="int." />
+<link rel="canonical" href="https://kkgkkei.github.io/int/" />
+<meta property="og:site_name" content="int." />
+<meta property="og:title" content="int.｜モードに選ぶ、インテリア・照明・植物・デスクのセレクト" />
+<meta property="og:description" content="インテリア・照明・観葉植物・デスク環境・ガジェットを、モードな視点でセレクト。タグで絞り込めます。" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://kkgkkei.github.io/int/" />
+<meta property="og:image" content="https://kkgkkei.github.io/int/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ja_JP" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="int.｜モードに選ぶ、インテリア・照明・植物・デスクのセレクト" />
+<meta name="twitter:description" content="インテリア・照明・観葉植物・デスク環境・ガジェットを、モードな視点でセレクト。タグで絞り込めます。" />
+<meta name="twitter:image" content="https://kkgkkei.github.io/int/og-image.jpg" />
+<link rel="icon" href="favicon.ico" sizes="48x48" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --ink: #111111;
+  --muted: #6e6e73;
+  --line: #e5e5e5;
+  --line-strong: #cfcfcd;
+  --bg: #ffffff;
+  --bg-soft: #f8f8f7;
+  --frame: #f5f5f3;
+  --soft: #f2f2f0;
+  --neon: #ccff00;
+  --radius: 2px;
+  --serif: "Cormorant Garamond", "Times New Roman", serif;
+  --sans: "Inter", "Noto Sans JP", sans-serif;
+  --jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--jp); font-size: 14px; line-height: 1.75; letter-spacing: 0.02em; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+img { display: block; max-width: 100%; }
+.wrap { width: min(1360px, calc(100% - 3rem)); margin-inline: auto; }
+
+/* masthead */
+.mast { display: grid; grid-template-columns: 1fr auto; gap: 1rem 3rem; align-items: end; padding: 3.6rem 0 1.6rem; border-bottom: 1px solid var(--ink); }
+.kicker { margin: 0 0 0.6rem; display: flex; align-items: center; gap: 0.6rem; font-family: var(--serif); font-style: italic; font-size: 1.05rem; letter-spacing: 0.08em; color: var(--muted); }
+.kicker::before { content: ""; width: 0.62rem; height: 0.62rem; background: var(--neon); border: 1px solid var(--ink); display: inline-block; }
+.logo { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(4rem, 9vw, 7rem); line-height: 0.85; letter-spacing: -0.02em; }
+.logo .dot { display: inline-block; width: 0.2em; height: 0.2em; background: var(--neon); border: 1px solid var(--ink); margin-left: 0.04em; vertical-align: baseline; }
+.lede { margin: 1.1rem 0 0; max-width: 40rem; color: var(--muted); font-size: 0.92rem; }
+.stats { display: flex; gap: 2rem; margin: 0; padding: 0; list-style: none; }
+.stats li { display: flex; flex-direction: column; align-items: flex-start; }
+.stats b { font-family: var(--serif); font-weight: 500; font-size: 2.2rem; line-height: 1; }
+.stats span { font-family: var(--sans); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: 0.35rem; }
+
+/* filters */
+.panel { padding: 1.4rem 0 0.6rem; border-bottom: 1px solid var(--line); }
+.toolbar { display: grid; grid-template-columns: 1fr 13rem auto; gap: 1rem 2rem; align-items: end; }
+.field { display: flex; flex-direction: column; gap: 0.2rem; font-family: var(--sans); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.field input, .field select { width: 100%; border: 0; border-bottom: 1px solid var(--ink); background: transparent; padding: 0.45rem 0; font-family: var(--jp); font-size: 0.95rem; letter-spacing: 0.02em; color: var(--ink); border-radius: 0; outline: none; }
+.field input:focus, .field select:focus { border-bottom-color: var(--ink); box-shadow: 0 2px 0 var(--neon); }
+.field input::placeholder { color: #a0a0a3; }
+.row-btns { display: flex; gap: 0.5rem; }
+.btn { border: 1px solid var(--ink); background: transparent; color: var(--ink); padding: 0.42rem 1.05rem; border-radius: var(--radius); cursor: pointer; font-size: 0.82rem; letter-spacing: 0.06em; transition: background 0.15s, color 0.15s; }
+.btn:hover { background: var(--neon); }
+.btn[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.btn[aria-pressed="true"]:hover { background: var(--ink); box-shadow: inset 0 -3px 0 var(--neon); }
+.btn.reset { border-color: var(--line-strong); color: var(--muted); }
+.btn.reset:hover { color: var(--ink); border-color: var(--ink); background: transparent; }
+
+.tagbar { display: flex; align-items: center; gap: 1rem; margin-top: 1.3rem; flex-wrap: wrap; }
+.tagbar-label { font-family: var(--sans); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.tabs { display: flex; gap: 0.2rem 1.6rem; overflow-x: auto; scrollbar-width: none; }
+.tab { position: relative; border: 0; background: none; padding: 0.35rem 0 0.5rem; cursor: pointer; font-size: 0.9rem; letter-spacing: 0.08em; color: var(--muted); white-space: nowrap; }
+.tab:hover { color: var(--ink); }
+.tab[aria-expanded="true"] { color: var(--ink); }
+.tab[aria-expanded="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--neon); box-shadow: 0 1px 0 var(--ink), 0 -1px 0 var(--ink); }
+.tab small { font-family: var(--sans); font-size: 0.66rem; margin-left: 0.3rem; background: var(--neon); color: var(--ink); padding: 0 0.32rem; border: 1px solid var(--ink); }
+.tagline { padding: 0.9rem 0 0.4rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.18rem 0.75rem; border: 1px solid var(--line-strong); border-radius: 999px; background: transparent; color: var(--ink); font-size: 0.78rem; line-height: 1.6; cursor: pointer; white-space: nowrap; transition: border-color 0.15s, background 0.15s; }
+.chip:hover { border-color: var(--ink); }
+.chip small { font-family: var(--sans); font-size: 0.66rem; color: var(--muted); }
+.chip[aria-pressed="true"] { background: var(--neon); border-color: var(--ink); color: var(--ink); }
+.chip[aria-pressed="true"] small { color: var(--ink); }
+.active-row { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-left: auto; }
+.active-row strong { font-weight: 500; font-size: 0.74rem; color: var(--muted); letter-spacing: 0.08em; }
+.active-row .chip { background: var(--neon); color: var(--ink); border-color: var(--ink); }
+.active-row .chip::after { content: "✕"; color: var(--ink); font-size: 0.7rem; margin-left: 0.1rem; }
+
+/* results */
+.result-head { display: flex; justify-content: space-between; align-items: baseline; padding: 2rem 0 1.2rem; }
+.result-head h2 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 1.9rem; letter-spacing: 0.02em; }
+.result-head p { margin: 0; font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.1em; color: var(--muted); }
+.result-head b { color: var(--ink); font-weight: 500; }
+.list { display: grid; grid-template-columns: 1fr; column-gap: 1.8rem; row-gap: 3.2rem; }
+.card { display: flex; flex-direction: column; min-width: 0; }
+.frame { position: relative; display: block; aspect-ratio: 1 / 1; background: var(--frame); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.frame img { width: 100%; height: 100%; object-fit: contain; padding: 9%; mix-blend-mode: multiply; transition: transform 0.5s ease; }
+.card:hover .frame img { transform: scale(1.035); }
+.badge { position: absolute; top: 0; left: 0; font-family: var(--sans); font-size: 0.64rem; letter-spacing: 0.18em; padding: 0.2rem 0.55rem; background: var(--neon); color: var(--ink); border-right: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.pband { position: absolute; right: 0; bottom: 0; font-family: var(--sans); font-size: 0.66rem; letter-spacing: 0.06em; padding: 0.15rem 0.5rem; background: #fff; color: var(--ink); border-left: 1px solid var(--line); border-top: 1px solid var(--line); }
+.body { padding-top: 0.9rem; display: flex; flex-direction: column; gap: 0.3rem; flex: 1; }
+.cat { margin: 0; font-family: var(--sans); font-size: 0.66rem; letter-spacing: 0.18em; color: var(--muted); display: flex; align-items: center; gap: 0.45rem; }
+.cat::before { content: ""; width: 0.42rem; height: 0.42rem; background: var(--neon); border: 1px solid var(--ink); }
+.card h3 { margin: 0; font-size: 0.98rem; font-weight: 500; line-height: 1.55; }
+.card h3 .brand { font-family: var(--sans); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.8rem; margin-right: 0.45rem; }
+.note { margin: 0; color: var(--muted); font-size: 0.82rem; }
+.card .chips { margin-top: 0.35rem; gap: 0.3rem; }
+.card .chip { font-size: 0.7rem; padding: 0.05rem 0.55rem; border-color: var(--line); color: var(--muted); }
+.card .chip:hover { color: var(--ink); }
+.card .chip[aria-pressed="true"] { color: var(--ink); border-color: var(--ink); }
+.cta { margin-top: auto; padding-top: 0.7rem; align-self: flex-start; display: inline-flex; align-items: center; gap: 0.4rem; font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.1em; text-decoration: none; border-bottom: 1px solid var(--ink); padding-bottom: 0.1rem; transition: background 0.15s, padding 0.15s; }
+.cta:hover, .cta:focus-visible { background: var(--neon); padding-left: 0.4rem; padding-right: 0.4rem; outline: none; }
+.empty { grid-column: 1 / -1; padding: 3rem 0; color: var(--muted); text-align: center; }
+
+/* photo-only */
+.list.compact { grid-template-columns: repeat(2, 1fr); column-gap: 0.8rem; row-gap: 0.8rem; }
+.list.compact .body { display: none; }
+.list.compact .frame .cap { position: absolute; inset: auto 0 0 0; padding: 0.6rem 0.7rem; background: var(--neon); color: var(--ink); border-top: 1px solid var(--ink); font-size: 0.74rem; line-height: 1.45; transform: translateY(101%); transition: transform 0.25s ease; }
+.list.compact .frame:hover .cap, .list.compact .frame:focus-visible .cap, .list.compact .frame.show .cap { transform: translateY(0); }
+.list.compact .pband { display: none; }
+.frame .cap { display: none; }
+.list.compact .frame .cap { display: block; }
+
+.more-wrap { text-align: center; padding: 3rem 0 0; }
+footer.colophon { margin-top: 4.5rem; padding: 1.6rem 0 3rem; border-top: 1px solid var(--ink); color: var(--muted); font-size: 0.76rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+footer .mark { font-family: var(--serif); font-size: 1.3rem; color: var(--ink); }
+footer p { margin: 0; }
+noscript { display: block; padding: 2rem 0; }
+
+@media (min-width: 640px) {
+  .list { grid-template-columns: repeat(2, 1fr); }
+  .list.compact { grid-template-columns: repeat(4, 1fr); }
+}
+@media (min-width: 960px) {
+  .list { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 1240px) {
+  .list { grid-template-columns: repeat(4, 1fr); }
+  .list.compact { grid-template-columns: repeat(5, 1fr); }
+}
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 2rem); }
+  .mast { grid-template-columns: 1fr; padding-top: 2.2rem; }
+  .stats { gap: 1.6rem; }
+  .toolbar { grid-template-columns: 1fr; gap: 1rem; }
+  .row-btns { margin-top: 0.3rem; }
+  .active-row { margin-left: 0; width: 100%; }
+  .result-head h2 { font-size: 1.5rem; }
+}
+@media (hover: none) {
+  .list.compact .frame .cap { transform: translateY(0); background: rgba(204,255,0,0.92); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Interior &amp; Objects — Mode Edit</p>
+      <h1 class="logo">int<span class="dot"></span></h1>
+      <p class="lede">インテリア・照明・観葉植物・デスク環境・ガジェットから、モードに暮らせるものをセレクト。タグで好みのテイストを絞り込めます。</p>
+    </div>
+    <ul class="stats" id="stats" aria-live="polite"></ul>
+  </header>
+
+  <main>
+    <section class="panel" aria-label="絞り込み">
+      <form id="toolbar" class="toolbar" action="" method="get">
+        <label class="field">Keyword
+          <input id="q" name="q" type="search" placeholder="ブランド・アイテム名・タグ" autocomplete="off" />
+        </label>
+        <label class="field">Sort
+          <select id="sort" name="sort">
+            <option value="rec">おすすめ順</option>
+            <option value="new">新着順</option>
+            <option value="price">価格帯順（安い順）</option>
+          </select>
+        </label>
+        <div class="row-btns">
+          <button type="button" id="compact" class="btn" aria-pressed="false">写真だけ</button>
+          <button type="button" id="clear" class="btn reset">リセット</button>
+        </div>
+      </form>
+      <div class="tagbar">
+        <span class="tagbar-label">Filter</span>
+        <div id="tabs" class="tabs" role="group" aria-label="タグの種類"></div>
+        <div id="active" class="active-row" aria-label="選択中のタグ"></div>
+      </div>
+      <div id="tagline" class="tagline" hidden></div>
+    </section>
+
+    <div class="result-head">
+      <h2 id="heading">All items</h2>
+      <p><b id="count">0</b> items</p>
+    </div>
+    <div id="list" class="list" aria-live="polite"><p class="empty">読み込み中です…</p></div>
+    <div id="more" class="more-wrap" hidden><button type="button" id="moreBtn" class="btn">もっと見る</button></div>
+  </main>
+
+  <footer class="colophon">
+    <p>当サイトはAmazonアソシエイト・プログラムの参加者です。価格・在庫状況はAmazon.co.jpにてご確認ください。</p>
+    <span class="mark">int.</span>
+  </footer>
+  <noscript>このページは JavaScript で一覧を表示します。</noscript>
+</div>
+
+<script>
+"use strict";
+const TAG = "sohganizer-22";
+const TABS = [
+  { id: "cat", label: "カテゴリ", order: ["インテリア", "照明", "観葉植物", "デスク環境", "ガジェット"] },
+  { id: "taste", label: "テイスト", order: ["モード", "ミニマル", "モダン", "インダストリアル", "ジャパンディ", "ミッドセンチュリー"] },
+  { id: "color", label: "カラー", order: ["ブラック", "ホワイト", "シルバー", "ウッド", "クリア・ガラス", "グリーン"] },
+  { id: "price", label: "価格帯", order: ["〜¥5,000", "¥5,000〜¥15,000", "¥15,000〜¥30,000", "¥30,000〜"] },
+  { id: "scene", label: "シーン", order: ["リビング", "デスク", "ベッドルーム", "玄関・棚"] },
+];
+const PAGE = 24;
+const state = { q: "", sort: "rec", sel: new Set(), open: "", compact: false, shown: PAGE };
+let items = [];
+
+const $ = (id) => document.getElementById(id);
+function el(tag, cls, text) { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+const key = (cat, name) => cat + ":" + name;
+
+function keysOf(it) {
+  const ks = new Set();
+  ks.add(key("cat", it.category));
+  (it.tastes || []).forEach((t) => ks.add(key("taste", t)));
+  (it.colors || []).forEach((t) => ks.add(key("color", t)));
+  if (it.price_band) ks.add(key("price", it.price_band));
+  (it.scenes || []).forEach((t) => ks.add(key("scene", t)));
+  return ks;
+}
+function amazonUrl(asin) { return "https://www.amazon.co.jp/dp/" + encodeURIComponent(asin) + "?tag=" + TAG; }
+
+function readUrl() {
+  const p = new URLSearchParams(location.search);
+  state.q = p.get("q") || "";
+  const s = p.get("sort");
+  state.sort = ["rec", "new", "price"].includes(s) ? s : "rec";
+  state.compact = p.get("view") === "photo";
+  state.sel = new Set();
+  for (const t of TABS) for (const v of p.getAll(t.id)) if (v) state.sel.add(key(t.id, v));
+}
+function writeUrl() {
+  const p = new URLSearchParams();
+  if (state.q) p.set("q", state.q);
+  if (state.sort !== "rec") p.set("sort", state.sort);
+  if (state.compact) p.set("view", "photo");
+  for (const k of state.sel) { const i = k.indexOf(":"); p.append(k.slice(0, i), k.slice(i + 1)); }
+  const s = p.toString();
+  try { history.replaceState(null, "", s ? location.pathname + "?" + decodeURIComponent(s).replace(/ /g, "%20") : location.pathname); } catch (e) { /* file:// */ }
+}
+
+function countOf(k) { let n = 0; for (const it of items) if (it.keys.has(k)) n += 1; return n; }
+
+function matches(it) {
+  const byCat = new Map();
+  for (const k of state.sel) { const c = k.slice(0, k.indexOf(":")); if (!byCat.has(c)) byCat.set(c, []); byCat.get(c).push(k); }
+  for (const ks of byCat.values()) if (!ks.some((k) => it.keys.has(k))) return false; // same tab OR, across tabs AND
+  const q = state.q.trim().toLowerCase();
+  if (q) {
+    const hay = [it.brand, it.name, it.note, it.amazon_title, it.category, it.price_band, ...(it.tastes || []), ...(it.colors || []), ...(it.scenes || [])].join(" ").toLowerCase();
+    if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
+  }
+  return true;
+}
+function sorted(list) {
+  const a = [...list];
+  if (state.sort === "new") a.sort((x, y) => (y.added || "").localeCompare(x.added || "") || y.order - x.order);
+  else if (state.sort === "price") a.sort((x, y) => (x.price ?? Infinity) - (y.price ?? Infinity) || x.order - y.order);
+  else a.sort((x, y) => x.order - y.order);
+  return a;
+}
+
+function chip(cat, name, opts = {}) {
+  const k = key(cat, name);
+  const b = el("button", "chip");
+  b.type = "button";
+  b.append(name);
+  if (opts.count != null) b.append(el("small", "", String(opts.count)));
+  b.setAttribute("aria-pressed", String(state.sel.has(k)));
+  b.addEventListener("click", (e) => { e.preventDefault(); toggle(k); });
+  return b;
+}
+function toggle(k) { state.sel.has(k) ? state.sel.delete(k) : state.sel.add(k); state.shown = PAGE; render(); }
+
+function renderTabs() {
+  const root = $("tabs");
+  root.replaceChildren();
+  for (const t of TABS) {
+    const b = el("button", "tab", t.label);
+    b.type = "button";
+    let n = 0; for (const k of state.sel) if (k.startsWith(t.id + ":")) n += 1;
+    if (n) b.appendChild(el("small", "", String(n)));
+    b.setAttribute("aria-expanded", String(state.open === t.id));
+    b.addEventListener("click", () => { state.open = state.open === t.id ? "" : t.id; render(); });
+    root.appendChild(b);
+  }
+}
+function renderTagline() {
+  const line = $("tagline");
+  line.replaceChildren();
+  const t = TABS.find((x) => x.id === state.open);
+  if (!t) { line.hidden = true; return; }
+  line.hidden = false;
+  const chips = el("div", "chips");
+  for (const n of t.order) { const c = countOf(key(t.id, n)); if (c) chips.appendChild(chip(t.id, n, { count: c })); }
+  line.appendChild(chips);
+}
+function renderActive() {
+  const row = $("active");
+  row.replaceChildren();
+  if (!state.sel.size && !state.q) return;
+  row.appendChild(el("strong", "", "選択中"));
+  for (const k of state.sel) {
+    const i = k.indexOf(":");
+    const b = el("button", "chip", k.slice(i + 1));
+    b.type = "button";
+    b.setAttribute("aria-label", k.slice(i + 1) + " を外す");
+    b.addEventListener("click", () => toggle(k));
+    row.appendChild(b);
+  }
+  if (state.q) {
+    const b = el("button", "chip", "「" + state.q + "」");
+    b.type = "button";
+    b.addEventListener("click", () => { state.q = ""; $("q").value = ""; render(); });
+    row.appendChild(b);
+  }
+}
+
+function renderCard(it) {
+  const card = el("article", "card");
+  const href = amazonUrl(it.asin);
+  const a = el("a", "frame");
+  a.href = href; a.target = "_blank"; a.rel = "sponsored noopener noreferrer";
+  a.setAttribute("aria-label", it.brand + " " + it.name + "（Amazonで見る）");
+  const img = el("img");
+  img.src = it.image; img.alt = it.brand + " " + it.name; img.loading = "lazy"; img.decoding = "async";
+  a.appendChild(img);
+  if (it.isNew) a.appendChild(el("span", "badge", "NEW"));
+  if (it.price_band) a.appendChild(el("span", "pband", it.price_band));
+  a.appendChild(el("span", "cap", (it.brand !== "—" ? it.brand + "  " : "") + it.name));
+  if (state.compact) a.addEventListener("click", (e) => { if (matchMedia("(hover: none)").matches) return; });
+  card.appendChild(a);
+
+  const body = el("div", "body");
+  body.appendChild(el("p", "cat", it.category));
+  const h = el("h3");
+  if (it.brand && it.brand !== "—") h.appendChild(el("span", "brand", it.brand));
+  h.appendChild(document.createTextNode(it.name));
+  body.appendChild(h);
+  if (it.note) body.appendChild(el("p", "note", it.note));
+  const chips = el("div", "chips");
+  for (const t of it.tastes || []) chips.appendChild(chip("taste", t));
+  for (const c of it.colors || []) chips.appendChild(chip("color", c));
+  body.appendChild(chips);
+  const cta = el("a", "cta", "Amazonで見る →");
+  cta.href = href; cta.target = "_blank"; cta.rel = "sponsored noopener noreferrer";
+  body.appendChild(cta);
+  card.appendChild(body);
+  return card;
+}
+
+function renderStats() {
+  const s = $("stats");
+  s.replaceChildren();
+  const tags = new Set();
+  for (const it of items) for (const k of it.keys) tags.add(k);
+  const cats = new Set(items.map((i) => i.category));
+  for (const [n, label] of [[items.length, "Items"], [cats.size, "Categories"], [tags.size, "Tags"]]) {
+    const li = el("li"); li.append(el("b", "", String(n)), el("span", "", label)); s.appendChild(li);
+  }
+}
+
+function render() {
+  renderTabs(); renderTagline(); renderActive();
+  $("compact").setAttribute("aria-pressed", String(state.compact));
+  const list = $("list");
+  list.classList.toggle("compact", state.compact);
+  const found = sorted(items.filter(matches));
+  $("count").textContent = String(found.length);
+  const selCats = [...state.sel].filter((k) => k.startsWith("cat:")).map((k) => k.slice(4));
+  $("heading").textContent = selCats.length === 1 ? selCats[0] : (state.sel.size || state.q ? "Selected items" : "All items");
+  list.replaceChildren();
+  if (!found.length) list.appendChild(el("p", "empty", "条件に合うアイテムがありません。タグを外してみてください。"));
+  const frag = document.createDocumentFragment();
+  for (const it of found.slice(0, state.shown)) frag.appendChild(renderCard(it));
+  list.appendChild(frag);
+  $("more").hidden = found.length <= state.shown;
+  writeUrl();
+}
+
+async function init() {
+  readUrl();
+  $("q").value = state.q;
+  $("sort").value = state.sort;
+  try {
+    const res = await fetch("data/items.json", { cache: "no-cache" });
+    const data = await res.json();
+    items = (data.items || []).map((it, i) => ({ ...it, order: it.order ?? i + 1 }));
+  } catch (e) {
+    $("list").replaceChildren(el("p", "empty", "データを読み込めませんでした。"));
+    return;
+  }
+  const dates = [...new Set(items.map((i) => i.added).filter(Boolean))].sort();
+  const latest = dates[dates.length - 1];
+  for (const it of items) { it.keys = keysOf(it); it.isNew = dates.length > 1 && it.added === latest; }
+  renderStats();
+  render();
+}
+$("q").addEventListener("input", () => { state.q = $("q").value; state.shown = PAGE; render(); });
+$("sort").addEventListener("change", () => { state.sort = $("sort").value; render(); });
+$("compact").addEventListener("click", () => { state.compact = !state.compact; render(); });
+$("clear").addEventListener("click", () => { state.q = ""; state.sort = "rec"; state.sel.clear(); state.compact = false; state.shown = PAGE; $("q").value = ""; $("sort").value = "rec"; render(); });
+$("moreBtn").addEventListener("click", () => { state.shown += PAGE; render(); });
+$("toolbar").addEventListener("submit", (e) => e.preventDefault());
+window.addEventListener("popstate", () => { readUrl(); $("q").value = state.q; $("sort").value = state.sort; render(); });
+init();
+</script>
+</body>
+</html>
