@@ -1,13 +1,13 @@
 {
-  "name": "int.",
+  "name": "int. — Objects for Living",
   "short_name": "int.",
-  "description": "インテリア・照明・観葉植物・デスク環境・ガジェットのモードなセレクト。",
+  "description": "空間とデスクのためのモードなセレクト。インテリア・照明・観葉植物・デスク環境・ガジェットのルックブック。",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#08080a",
+  "theme_color": "#08080a",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
