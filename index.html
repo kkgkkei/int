@@ -193,7 +193,7 @@ footer .wm i { display: inline-block; width: 5px; height: 5px; background: var(-
 .modal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px; visibility: hidden; }
 .modal.on { visibility: visible; }
 .modal .scrim { z-index: 0; }
-.qv-card { position: relative; z-index: 1; width: min(1040px, 100%); max-height: calc(100vh - 48px); overflow: auto; grid-template-rows: minmax(0, 1fr); background: var(--bg2); border: 1px solid var(--hair-strong); display: grid; grid-template-columns: 1.1fr 1fr; opacity: 0; transform: translateY(12px); transition: opacity .25s, transform .25s; }
+.qv-card { position: relative; z-index: 1; width: min(1040px, 100%); max-height: calc(100vh - 48px); overflow: auto; grid-template-rows: auto; background: var(--bg2); border: 1px solid var(--hair-strong); display: grid; grid-template-columns: 1.1fr 1fr; opacity: 0; transform: translateY(12px); transition: opacity .25s, transform .25s; }
 .modal.on .qv-card { opacity: 1; transform: none; }
 .qv-plate { background: var(--plate); display: grid; place-items: center; padding: 6%; min-height: 320px; min-width: 0; }
 .qv-plate img { max-height: 70vh; width: 100%; height: 100%; object-fit: contain; }
@@ -213,6 +213,50 @@ footer .wm i { display: inline-block; width: 5px; height: 5px; background: var(-
 .qv-nav { position: absolute; bottom: 16px; left: calc(52.4% + 36px); display: flex; gap: 6px; z-index: 2; }
 .qv-nav button { width: 34px; height: 34px; border: 1px solid var(--hair-strong); background: var(--bg2); color: var(--fg); border-radius: 1px; }
 .qv-nav button:hover { border-color: var(--neon); color: var(--neon); }
+.qv-nav .nl { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.16em; color: var(--fg2); align-self: center; margin-right: 4px; }
+.qv-card.has-style .qv-nav { position: static; grid-column: 1 / -1; justify-content: flex-end; padding: 0 36px 18px; margin-top: -14px; background: var(--bg); }
+
+/* ---------- styling examples (IG / Threads) ---------- */
+.plate .exb { position: absolute; left: 0; bottom: 0; z-index: 3; display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.14em; background: rgba(8,8,10,0.88); color: var(--fg); border-top: 1px solid var(--neon-line); border-right: 1px solid var(--neon-line); padding: 3px 8px; }
+.plate .exb b { color: var(--neon); font-weight: 500; }
+.grid.photo .plate .exb { font-size: 0.54rem; padding: 2px 6px; }
+.sw { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; border: 1px solid var(--hair); background: var(--surface); color: var(--fg); border-radius: 1px; padding: 10px 12px; font-size: 0.84rem; text-align: left; }
+.sw:hover { border-color: var(--neon-line); }
+.sw .swl { display: flex; flex-direction: column; gap: 1px; }
+.sw .swl small { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.14em; color: var(--fg2); }
+.sw .swt { flex: 0 0 auto; width: 38px; height: 20px; border: 1px solid var(--hair-strong); position: relative; border-radius: 1px; transition: background .15s, border-color .15s; }
+.sw .swt::after { content: ""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; background: var(--fg2); transition: transform .18s, background .18s; }
+.sw[aria-pressed="true"] { border-color: var(--neon); }
+.sw[aria-pressed="true"] .swt { background: var(--neon); border-color: var(--neon); }
+.sw[aria-pressed="true"] .swt::after { transform: translateX(18px); background: var(--ink); }
+.sw .cnt { font-family: var(--mono); font-size: 0.64rem; color: var(--fg2); margin-left: auto; margin-right: 10px; }
+
+.qv-style { grid-column: 1 / -1; border-top: 1px solid var(--hair); padding: 28px 36px 36px; background: var(--bg); }
+.qv-style .sh { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; padding-bottom: 10px; border-bottom: 1px solid var(--hair); }
+.qv-style .sh h3 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 0.95rem; letter-spacing: 0.18em; }
+.qv-style .sh h3 span { color: var(--neon); }
+.qv-style .sh h3 { white-space: nowrap; }
+.qv-style .sh small { text-align: right; }
+.qv-style .sh small { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; color: var(--fg2); }
+.sx-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; align-items: start; }
+.sx { border: 1px solid var(--hair); background: var(--surface); border-radius: 2px; display: flex; flex-direction: column; min-width: 0; position: relative; }
+.sx::before { content: ""; position: absolute; left: 0; top: 0; width: 28px; height: 2px; background: var(--neon); }
+.sx-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px 10px; }
+.sx-pf { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.18em; color: var(--neon); }
+.sx-author { font-family: var(--display); font-size: 0.8rem; color: var(--fg); letter-spacing: 0.02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sx-quote { margin: 0; padding: 0 14px 12px; color: var(--fg2); font-size: 0.8rem; line-height: 1.65; }
+.sx-embed { position: relative; margin: 0 10px; background: #fff; border-radius: 2px; overflow: hidden; min-height: 120px; }
+.sx-embed iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+.sx-embed .ld { position: absolute; inset: 0; display: grid; place-items: center; background: var(--surface2); color: var(--fg2); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.18em; transition: opacity .3s; }
+.sx-embed .ld::after { content: ""; width: 18px; height: 18px; margin-top: 34px; border: 2px solid var(--hair-strong); border-top-color: var(--neon); border-radius: 50%; animation: sxspin .8s linear infinite; position: absolute; }
+.sx-embed.loaded .ld { opacity: 0; pointer-events: none; }
+@keyframes sxspin { to { transform: rotate(360deg); } }
+.sx-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 14px 12px; }
+.sx-link { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; color: var(--fg); text-decoration: none; border: 1px solid var(--hair-strong); padding: 4px 10px; border-radius: 1px; transition: background .15s, color .15s, border-color .15s; }
+.sx-link:hover, .sx-link:focus-visible { background: var(--neon); border-color: var(--neon); color: var(--ink); }
+.sx-toggle { border: 0; background: none; color: var(--fg2); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.12em; text-decoration: underline; text-underline-offset: 3px; padding: 4px 0; }
+.sx-toggle:hover { color: var(--neon); }
+.sx-note { margin: 14px 0 0; color: #5d5d66; font-size: 0.68rem; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1100px) {
@@ -257,7 +301,11 @@ footer .wm i { display: inline-block; width: 5px; height: 5px; background: var(-
   .qv-plate img { max-height: none; }
   .qv-info { padding: 26px 20px 64px; }
   .qv-nav { position: static; justify-content: flex-end; margin-top: 4px; }
+  .qv-card.has-style .qv-nav { padding: 0 16px 18px; margin-top: -8px; }
   .qv-card { grid-template-rows: auto auto; }
+  .qv-style { padding: 22px 16px 28px; }
+  .sx-grid { grid-template-columns: 1fr; }
+  .plate .exb { font-size: 0.52rem; padding: 2px 6px; letter-spacing: 0.1em; }
 }
 @media (hover: none) {
   .grid.photo .plate .cap { transform: translateY(0); background: rgba(204,255,0,0.92); }
@@ -326,6 +374,14 @@ footer .wm i { display: inline-block; width: 5px; height: 5px; background: var(-
         <button type="button" data-sort="price" aria-pressed="false">価格帯順</button>
       </div>
     </div>
+    <div class="grp">
+      <h3>Styling / 活用例</h3>
+      <button type="button" class="sw" id="exToggle" aria-pressed="false">
+        <span class="swl">活用例あり<small>INSTAGRAM / THREADS の投稿があるアイテム</small></span>
+        <span class="cnt" id="exCount"></span>
+        <span class="swt" aria-hidden="true"></span>
+      </button>
+    </div>
     <div id="groups"></div>
   </div>
   <div class="drawer-foot">
@@ -351,7 +407,7 @@ const GROUPS = [
   { id: "scene", label: "シーン", en: "Scene", order: ["リビング", "デスク", "ベッドルーム", "玄関・棚"] },
 ];
 const PAGE = 48;
-const state = { q: "", sort: "rec", sel: new Set(), photo: false, shown: PAGE };
+const state = { q: "", sort: "rec", sel: new Set(), photo: false, shown: PAGE, ex: false };
 let items = [];
 let qvIndex = -1;
 let lastFocus = null;
@@ -360,6 +416,24 @@ const $ = (id) => document.getElementById(id);
 function el(tag, cls, text) { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
 const key = (g, name) => g + ":" + name;
 const amazonUrl = (asin) => "https://www.amazon.co.jp/dp/" + encodeURIComponent(asin) + "?tag=" + TAG;
+
+/* Instagram / Threads: platform is detected from the URL, so adding a URL to items.json is enough */
+function socialInfo(ex) {
+  let u;
+  try { u = new URL(ex.url); } catch (e) { return null; }
+  if (u.protocol !== "https:") return null;
+  const host = u.hostname.replace(/^(www|m)\./, "");
+  let m;
+  if (host === "instagram.com" && (m = u.pathname.match(/^\/(?:[A-Za-z0-9._]+\/)?(p|reel|reels|tv)\/([A-Za-z0-9_-]+)/))) {
+    const kind = m[1] === "reels" ? "reel" : m[1];
+    return { platform: "instagram", label: "INSTAGRAM", short: "IG", url: `https://www.instagram.com/${kind}/${m[2]}/`, embed: `https://www.instagram.com/${kind}/${m[2]}/embed/captioned/`, h: 760 };
+  }
+  if ((host === "threads.com" || host === "threads.net") && (m = u.pathname.match(/^\/@([A-Za-z0-9._]+)\/post\/([A-Za-z0-9_-]+)/))) {
+    return { platform: "threads", label: "THREADS", short: "TH", url: `https://www.threads.com/@${m[1]}/post/${m[2]}`, embed: `https://www.threads.com/@${m[1]}/post/${m[2]}/embed`, h: 520, user: m[1] };
+  }
+  return null;
+}
+const examplesOf = (it) => (Array.isArray(it.examples) ? it.examples : []).map((ex) => ({ ex, info: socialInfo(ex) })).filter((x) => x.info);
 
 function keysOf(it) {
   const ks = new Set();
@@ -377,6 +451,7 @@ function readUrl() {
   const s = p.get("sort");
   state.sort = ["rec", "new", "price"].includes(s) ? s : "rec";
   state.photo = p.get("view") === "photo";
+  state.ex = p.get("examples") === "1";
   state.sel = new Set();
   for (const g of GROUPS) for (const v of p.getAll(g.id)) if (v) state.sel.add(key(g.id, v));
 }
@@ -385,6 +460,7 @@ function writeUrl() {
   if (state.q) p.set("q", state.q);
   if (state.sort !== "rec") p.set("sort", state.sort);
   if (state.photo) p.set("view", "photo");
+  if (state.ex) p.set("examples", "1");
   for (const g of GROUPS) for (const k of state.sel) if (k.startsWith(g.id + ":")) p.append(g.id, k.slice(g.id.length + 1));
   const s = p.toString();
   try { history.replaceState(null, "", s ? location.pathname + "?" + decodeURIComponent(s).replace(/ /g, "%20") : location.pathname); } catch (e) { /* file:// */ }
@@ -399,6 +475,7 @@ function matchesExcept(it, skip) {
     byGroup.get(g).push(k);
   }
   for (const ks of byGroup.values()) if (!ks.some((k) => it.keys.has(k))) return false; // OR within group, AND across groups
+  if (state.ex && !it.exs.length) return false;
   const q = state.q.trim().toLowerCase();
   if (q) {
     const hay = [it.brand, it.name, it.note, it.amazon_title, it.category, it.price_band, ...(it.tastes || []), ...(it.colors || []), ...(it.scenes || [])].join(" ").toLowerCase();
@@ -418,7 +495,7 @@ function sorted(list) {
 function currentList() { return sorted(items.filter(matches)); }
 
 function toggle(k) { state.sel.has(k) ? state.sel.delete(k) : state.sel.add(k); state.shown = PAGE; render(); }
-function clearAll() { state.sel.clear(); state.q = ""; state.shown = PAGE; $("q").value = ""; render(); }
+function clearAll() { state.sel.clear(); state.q = ""; state.ex = false; state.shown = PAGE; $("q").value = ""; render(); }
 
 /* lookbook rhythm: every 7 objects, alternate a wide feature on the left / right */
 function featureFlags(n) {
@@ -454,7 +531,7 @@ function renderCatnav() {
 function renderActive() {
   const box = $("active");
   box.replaceChildren();
-  const n = state.sel.size + (state.q ? 1 : 0);
+  const n = state.sel.size + (state.q ? 1 : 0) + (state.ex ? 1 : 0);
   box.hidden = n === 0;
   const fc = $("fcount");
   fc.hidden = n === 0;
@@ -468,6 +545,13 @@ function renderActive() {
     b.appendChild(el("i", "", "✕"));
     b.setAttribute("aria-label", k.slice(g.id.length + 1) + " を外す");
     b.addEventListener("click", () => toggle(k));
+    box.appendChild(b);
+  }
+  if (state.ex) {
+    const b = el("button", "apill", "活用例あり");
+    b.type = "button";
+    b.appendChild(el("i", "", "✕"));
+    b.addEventListener("click", () => { state.ex = false; state.shown = PAGE; render(); });
     box.appendChild(b);
   }
   if (state.q) {
@@ -511,6 +595,8 @@ function renderDrawer() {
     root.appendChild(sec);
   }
   for (const b of $("sorts").children) b.setAttribute("aria-pressed", String(b.dataset.sort === state.sort));
+  $("exToggle").setAttribute("aria-pressed", String(state.ex));
+  $("exCount").textContent = items.filter((it) => it.exs.length && matchesExcept(it, null)).length + " items";
   const n = currentList().length;
   $("showBtn").textContent = "SHOW " + n + " OBJECTS";
   $("drawerSub").textContent = n + " / " + items.length;
@@ -526,6 +612,13 @@ function card(it, i, feature, list) {
   img.src = it.image; img.alt = it.brand + " " + it.name; img.loading = i < 6 ? "eager" : "lazy"; img.decoding = "async";
   plate.appendChild(img);
   if (it.isNew) plate.appendChild(el("span", "new", "NEW"));
+  if (it.exs.length) {
+    const kinds = [...new Set(it.exs.map((x) => x.info.short))];
+    const b = el("span", "exb");
+    b.append(el("b", "", kinds.join("·")), document.createTextNode(" 活用例 " + it.exs.length + "件"));
+    b.title = "Instagram / Threads の活用例があります";
+    plate.appendChild(b);
+  }
   plate.appendChild(el("span", "qv", "QUICK VIEW"));
   plate.appendChild(el("span", "cap", (it.brand && it.brand !== "—" ? it.brand + "  " : "") + it.name));
   plate.addEventListener("click", () => openQuick(list, i, plate));
@@ -591,6 +684,70 @@ function closeDrawer() {
   if (lastFocus && lastFocus.focus) lastFocus.focus();
 }
 
+/* styling examples: quote card always shown, official embed lazy-loaded only when Quick-View opens */
+function stylingSection(it) {
+  const sec = el("section", "qv-style");
+  sec.setAttribute("aria-label", "STYLING / 活用例");
+  const sh = el("div", "sh");
+  const h = el("h3"); h.append(el("span", "", "STYLING"), document.createTextNode(" / 活用例"));
+  const kinds = [...new Set(it.exs.map((x) => x.info.label))].join(" · ");
+  sh.append(h, el("small", "", it.exs.length + " POSTS — " + kinds));
+  sec.appendChild(sh);
+  const g = el("div", "sx-grid");
+  for (const { ex, info } of it.exs) {
+    const cardEl = el("article", "sx");
+    const head = el("div", "sx-head");
+    const author = ex.author || (info.user ? "@" + info.user : "");
+    head.append(el("span", "sx-pf", info.label), el("span", "sx-author", author));
+    cardEl.appendChild(head);
+    if (ex.caption) cardEl.appendChild(el("p", "sx-quote", ex.caption));
+    const box = el("div", "sx-embed");
+    box.style.height = info.h + "px";
+    const ld = el("div", "ld", "LOADING " + info.label + "…");
+    const fr = document.createElement("iframe");
+    fr.src = info.embed;
+    fr.loading = "lazy";
+    fr.title = info.label + " " + author + " の投稿";
+    fr.setAttribute("scrolling", "no");
+    fr.referrerPolicy = "strict-origin-when-cross-origin";
+    fr.addEventListener("load", () => {
+      box.classList.add("loaded");
+      if (info.platform === "instagram") { measureIG(fr); setTimeout(() => measureIG(fr), 1500); }
+      else fr.setAttribute("scrolling", "auto");
+    });
+    box.append(fr, ld);
+    cardEl.appendChild(box);
+    const foot = el("div", "sx-foot");
+    const a = el("a", "sx-link", info.label === "INSTAGRAM" ? "Instagramで見る ↗" : "Threadsで見る ↗");
+    a.href = ex.url && /^https:\/\//.test(ex.url) ? ex.url : info.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    const tg = el("button", "sx-toggle", "埋め込みを隠す"); tg.type = "button";
+    tg.addEventListener("click", () => { const hide = !box.hidden; box.hidden = hide; tg.textContent = hide ? "埋め込みを表示" : "埋め込みを隠す"; });
+    foot.append(tg, a);
+    cardEl.appendChild(foot);
+    g.appendChild(cardEl);
+  }
+  sec.appendChild(g);
+  sec.appendChild(el("p", "sx-note", "投稿は各投稿者のものです。埋め込みが表示されない場合は各リンクからご覧ください。"));
+  return sec;
+}
+function measureIG(fr) {
+  try { fr.contentWindow.postMessage(JSON.stringify({ type: "MEASURE" }), "https://www.instagram.com"); } catch (e) { /* ignore */ }
+}
+window.addEventListener("message", (e) => {
+  if (!/(^|\.)instagram\.com$/.test(new URL(e.origin).hostname) && !/(^|\.)threads\.(com|net)$/.test(new URL(e.origin).hostname)) return;
+  let d = e.data;
+  if (typeof d === "string") { try { d = JSON.parse(d); } catch (err) { return; } }
+  if (d == null) return;
+  const hgt = typeof d === "number" ? d : (d && d.details && d.details.height);
+  if (!hgt || !Number.isFinite(hgt)) return;
+  for (const fr of document.querySelectorAll(".sx-embed iframe")) {
+    if (fr.contentWindow === e.source) {
+      const h = Math.max(240, Math.min(1400, Math.ceil(hgt)));
+      fr.parentElement.style.height = h + "px";
+    }
+  }
+});
+
 /* quick view */
 function openQuick(list, i, from) {
   lastFocus = from || document.activeElement;
@@ -612,6 +769,8 @@ function renderQuick(list) {
   if (!it) return;
   const c = $("qvCard");
   c.replaceChildren();
+  c.classList.toggle("has-style", it.exs.length > 0);
+  c.scrollTop = 0;
   const close = el("button", "x qv-close", "✕");
   close.type = "button"; close.setAttribute("aria-label", "閉じる");
   close.addEventListener("click", closeQuick);
@@ -652,12 +811,13 @@ function renderQuick(list) {
   cta.href = amazonUrl(it.asin); cta.target = "_blank"; cta.rel = "sponsored noopener noreferrer";
   info.appendChild(cta);
   c.appendChild(info);
+  if (it.exs.length) c.appendChild(stylingSection(it));
   const nav = el("div", "qv-nav");
   const prev = el("button", "", "←"); prev.type = "button"; prev.setAttribute("aria-label", "前のアイテム");
   const next = el("button", "", "→"); next.type = "button"; next.setAttribute("aria-label", "次のアイテム");
   prev.addEventListener("click", () => { qvIndex = (qvIndex - 1 + list.length) % list.length; renderQuick(list); });
   next.addEventListener("click", () => { qvIndex = (qvIndex + 1) % list.length; renderQuick(list); });
-  nav.append(prev, next);
+  nav.append(el("span", "nl", "NO." + String(qvIndex + 1).padStart(2, "0") + " / " + String(list.length).padStart(2, "0")), prev, next);
   c.appendChild(nav);
   setTimeout(() => close.focus(), 30);
 }
@@ -675,7 +835,7 @@ async function init() {
   }
   const dates = [...new Set(items.map((i) => i.added).filter(Boolean))].sort();
   const latest = dates[dates.length - 1];
-  for (const it of items) { it.keys = keysOf(it); it.isNew = dates.length > 1 && it.added === latest; }
+  for (const it of items) { it.keys = keysOf(it); it.exs = examplesOf(it); it.isNew = dates.length > 1 && it.added === latest; }
   $("total").textContent = String(items.length);
   render();
 }
@@ -685,6 +845,7 @@ $("closeFilter").addEventListener("click", closeDrawer);
 $("scrim").addEventListener("click", closeDrawer);
 $("showBtn").addEventListener("click", closeDrawer);
 $("reset").addEventListener("click", () => { state.sort = "rec"; clearAll(); });
+$("exToggle").addEventListener("click", () => { state.ex = !state.ex; state.shown = PAGE; render(); });
 $("q").addEventListener("input", () => { state.q = $("q").value; state.shown = PAGE; render(); });
 for (const b of $("sorts").children) b.addEventListener("click", () => { state.sort = b.dataset.sort; render(); });
 $("vLook").addEventListener("click", () => { state.photo = false; render(); });
